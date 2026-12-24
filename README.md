@@ -1,4 +1,1 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/guus4324343/guus4324343/output/snake.svg" alt="Snake animation" />
-  <p>🚀 AI Developer • Roblox • ML</p>
-</div>
+<img src="space.gif" width="100%" alt="ASCII art: the name GUS inside a glowing black hole, with planets in orbit, the Earth, stars and falling stars">
